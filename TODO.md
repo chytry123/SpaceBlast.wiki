@@ -1,1 +1,1 @@
-Things to add
+* Icons showing buffs (powerups) duration
